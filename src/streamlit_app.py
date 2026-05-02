@@ -102,5 +102,5 @@ if st.button("Получить результат", key="result_btn"):
 with st.expander("ℹ️ О сервисе"):
     st.markdown("""
     - **Модель**: ruBert-base + LoRA
-    - **Точность**: 86.8%
+    - **Точность**: 88.01%
     """)
