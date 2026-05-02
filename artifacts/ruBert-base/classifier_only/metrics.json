@@ -1,0 +1,9 @@
+{
+  "mode": "classifier_only",
+  "model_name": "sberbank-ai/ruBert-base",
+  "val_loss_min": 0.4991527114595686,
+  "epoch_min": 17,
+  "test_accuracy": 0.7937649880095923,
+  "time_per_iter": 0.10953165983606557,
+  "total_time": 400.885875
+}

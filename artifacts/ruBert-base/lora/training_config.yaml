@@ -1,0 +1,7 @@
+batch_size: 16
+epochs: 30
+learning_rate: 0.0002
+max_length: 128
+mode: lora
+model_name: sberbank-ai/ruBert-base
+use_sampler: true

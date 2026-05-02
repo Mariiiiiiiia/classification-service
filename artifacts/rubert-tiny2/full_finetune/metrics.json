@@ -1,0 +1,9 @@
+{
+  "mode": "full_finetune",
+  "model_name": "cointegrated/rubert-tiny2",
+  "val_loss_min": 0.412301846912929,
+  "epoch_min": 4,
+  "test_accuracy": 0.8537170263788969,
+  "time_per_iter": 0.008415633004610656,
+  "total_time": 30.801216796875
+}

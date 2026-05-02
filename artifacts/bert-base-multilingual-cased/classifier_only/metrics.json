@@ -1,0 +1,9 @@
+{
+  "mode": "classifier_only",
+  "model_name": "google-bert/bert-base-multilingual-cased",
+  "val_loss_min": 0.9617329069546291,
+  "epoch_min": 10,
+  "test_accuracy": 0.407673860911271,
+  "time_per_iter": 0.08061994535519126,
+  "total_time": 295.069
+}

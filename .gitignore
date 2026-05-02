@@ -1,0 +1,5 @@
+venv/
+
+artifacts/**/*.safetensors
+artifacts/**/tokenizer.json
+artifacts/**/vocab.txt

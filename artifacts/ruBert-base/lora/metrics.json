@@ -1,0 +1,9 @@
+{
+  "mode": "lora",
+  "model_name": "sberbank-ai/ruBert-base",
+  "val_loss_min": 0.40874051621982027,
+  "epoch_min": 4,
+  "test_accuracy": 0.8800959232613909,
+  "time_per_iter": 0.08822375341530055,
+  "total_time": 322.8989375
+}

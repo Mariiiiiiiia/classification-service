@@ -1,0 +1,9 @@
+{
+  "mode": "lora",
+  "model_name": "cointegrated/rubert-tiny2",
+  "val_loss_min": 0.48745329465184895,
+  "epoch_min": 5,
+  "test_accuracy": 0.8177458033573142,
+  "time_per_iter": 0.005146872865437158,
+  "total_time": 18.8375546875
+}

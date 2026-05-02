@@ -1,0 +1,50 @@
+services:
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"
+
+  worker-1:
+    build: .
+    command: celery -A src.tasks.celery_app worker --loglevel=info --pool=solo --hostname=worker1@%h
+    environment:
+      - REDIS_URL=redis://redis:6379/0
+    depends_on:
+      - redis
+    volumes:
+      - ./artifacts:/app/artifacts
+
+  worker-2:
+      build: .
+      command: celery -A src.tasks.celery_app worker --loglevel=info --pool=solo --hostname=worker2@%h
+      environment:
+        - REDIS_URL=redis://redis:6379/0
+      depends_on:
+        - redis
+      volumes:
+        - ./artifacts:/app/artifacts
+
+  api:
+    build: .
+    command: uvicorn src.app:app --host 0.0.0.0 --port 8001 --reload
+    ports:
+      - "8001:8001"
+    environment:
+      - REDIS_URL=redis://redis:6379/0
+    depends_on:
+      - redis
+    volumes:
+      - ./artifacts:/app/artifacts
+
+
+  streamlit:
+    build: .
+    command: streamlit run src/streamlit_app.py --server.port 8501 --server.address 0.0.0.0
+    ports:
+      - "8501:8501"
+    environment:
+      - API_URL=http://api:8000
+    depends_on:
+      - api
+    volumes:
+      - ./src:/app/src

@@ -1,0 +1,9 @@
+{
+  "mode": "lora",
+  "model_name": "google-bert/bert-base-multilingual-cased",
+  "val_loss_min": 0.39644805022648405,
+  "epoch_min": 8,
+  "test_accuracy": 0.8201438848920863,
+  "time_per_iter": 0.1299572318989071,
+  "total_time": 475.64346875
+}

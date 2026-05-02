@@ -1,0 +1,85 @@
+2026-04-30 12:18:36 | INFO | req=init | task=none | Загрузка модели из artifacts\ruBert-base\lora\model
+2026-04-30 12:18:39 | INFO | req=init | task=none | Модель загружена
+2026-04-30 12:18:39 | INFO | req=1 | task=2 | Классификация текста (длина: 50)
+2026-04-30 12:18:39 | INFO | req=1 | task=2 | Результат: класс 5
+2026-04-30 12:18:39 | INFO | req=1 | task=2 | Классификация текста (длина: 60)
+2026-04-30 12:18:39 | INFO | req=1 | task=2 | Результат: класс 1
+2026-04-30 12:18:39 | INFO | req=1 | task=2 | Классификация текста (длина: 47)
+2026-04-30 12:18:39 | INFO | req=1 | task=2 | Результат: класс 5
+2026-04-30 10:22:47 | INFO | req=init | task=none | module = loader| Загрузка модели из artifacts/ruBert-base/lora/model
+2026-04-30 10:22:47 | INFO | req=init | task=none | module = loader| Загрузка модели из artifacts/ruBert-base/lora/model
+2026-04-30 10:22:47 | INFO | req=init | task=none | module = loader| Загрузка модели из artifacts/ruBert-base/lora/model
+2026-04-30 10:25:39 | INFO | req=init | task=none | module = loader| Модель загружена
+2026-04-30 10:25:55 | INFO | req=init | task=none | module = loader| Модель загружена
+2026-04-30 13:28:40 | INFO | req=init | task=none | module = loader| Загрузка модели из artifacts\ruBert-base\lora\model
+2026-04-30 13:28:46 | INFO | req=init | task=none | module = loader| Модель загружена
+2026-04-30 13:29:18 | INFO | req=init | task=none | module = loader| Загрузка модели из artifacts\ruBert-base\lora\model
+2026-04-30 13:29:19 | INFO | req=init | task=none | module = loader| Загрузка модели из artifacts\ruBert-base\lora\model
+2026-04-30 13:29:19 | INFO | req=init | task=none | module = loader| Загрузка модели из artifacts\ruBert-base\lora\model
+2026-04-30 13:29:20 | INFO | req=init | task=none | module = loader| Загрузка модели из artifacts\ruBert-base\lora\model
+2026-04-30 13:29:20 | INFO | req=init | task=none | module = loader| Загрузка модели из artifacts\ruBert-base\lora\model
+2026-04-30 13:29:20 | INFO | req=init | task=none | module = loader| Загрузка модели из artifacts\ruBert-base\lora\model
+2026-04-30 13:29:20 | INFO | req=init | task=none | module = loader| Загрузка модели из artifacts\ruBert-base\lora\model
+2026-04-30 13:29:20 | INFO | req=init | task=none | module = loader| Загрузка модели из artifacts\ruBert-base\lora\model
+2026-04-30 13:30:37 | INFO | req=init | task=none | module = loader| Модель загружена
+2026-04-30 13:31:07 | INFO | req=init | task=none | module = loader| Модель загружена
+2026-04-30 13:31:08 | INFO | req=init | task=none | module = loader| Модель загружена
+2026-04-30 13:31:09 | INFO | req=init | task=none | module = loader| Модель загружена
+2026-04-30 13:31:09 | INFO | req=init | task=none | module = loader| Модель загружена
+2026-04-30 13:31:09 | INFO | req=init | task=none | module = loader| Модель загружена
+2026-04-30 13:31:09 | INFO | req=init | task=none | module = loader| Модель загружена
+2026-04-30 13:31:10 | INFO | req=init | task=none | module = loader| Модель загружена
+2026-04-30 13:44:38 | INFO | req=init | task=none | module = loader| Загрузка модели из artifacts\ruBert-base\lora\model
+2026-04-30 13:44:42 | INFO | req=init | task=none | module = loader| Модель загружена
+2026-04-30 13:45:01 | INFO | req=init | task=none | module = loader| Загрузка модели из artifacts\ruBert-base\lora\model
+2026-04-30 13:45:02 | INFO | req=init | task=none | module = loader| Загрузка модели из artifacts\ruBert-base\lora\model
+2026-04-30 13:45:02 | INFO | req=init | task=none | module = loader| Загрузка модели из artifacts\ruBert-base\lora\model
+2026-04-30 13:45:03 | INFO | req=init | task=none | module = loader| Загрузка модели из artifacts\ruBert-base\lora\model
+2026-04-30 13:45:03 | INFO | req=init | task=none | module = loader| Загрузка модели из artifacts\ruBert-base\lora\model
+2026-04-30 13:45:03 | INFO | req=init | task=none | module = loader| Загрузка модели из artifacts\ruBert-base\lora\model
+2026-04-30 13:45:04 | INFO | req=init | task=none | module = loader| Загрузка модели из artifacts\ruBert-base\lora\model
+2026-04-30 13:45:04 | INFO | req=init | task=none | module = loader| Загрузка модели из artifacts\ruBert-base\lora\model
+2026-04-30 13:45:04 | INFO | req=init | task=none | module = loader| Загрузка модели из artifacts\ruBert-base\lora\model
+2026-04-30 13:45:13 | INFO | req=init | task=none | module = loader| Модель загружена
+2026-04-30 13:45:19 | INFO | req=init | task=none | module = loader| Модель загружена
+2026-04-30 13:45:36 | INFO | req=init | task=none | module = loader| Модель загружена
+2026-04-30 13:45:57 | INFO | req=init | task=none | module = loader| Загрузка модели из artifacts\ruBert-base\lora\model
+2026-04-30 13:45:57 | INFO | req=init | task=none | module = loader| Загрузка модели из artifacts\ruBert-base\lora\model
+2026-04-30 13:45:57 | INFO | req=init | task=none | module = loader| Загрузка модели из artifacts\ruBert-base\lora\model
+2026-04-30 13:45:57 | INFO | req=init | task=none | module = loader| Загрузка модели из artifacts\ruBert-base\lora\model
+2026-04-30 13:45:57 | INFO | req=init | task=none | module = loader| Загрузка модели из artifacts\ruBert-base\lora\model
+2026-04-30 13:45:57 | INFO | req=init | task=none | module = loader| Загрузка модели из artifacts\ruBert-base\lora\model
+2026-04-30 13:46:00 | INFO | req=init | task=none | module = loader| Загрузка модели из artifacts\ruBert-base\lora\model
+2026-04-30 13:46:06 | INFO | req=init | task=none | module = loader| Модель загружена
+2026-04-30 13:46:07 | INFO | req=init | task=none | module = loader| Модель загружена
+2026-04-30 13:46:07 | INFO | req=init | task=none | module = loader| Модель загружена
+2026-04-30 13:46:07 | INFO | req=init | task=none | module = loader| Модель загружена
+2026-04-30 13:46:07 | INFO | req=init | task=none | module = loader| Модель загружена
+2026-04-30 13:46:07 | INFO | req=init | task=none | module = loader| Модель загружена
+2026-04-30 13:46:07 | INFO | req=init | task=none | module = loader| Модель загружена
+2026-04-30 13:47:14 | INFO | req=d0b419ce | task=none | module = api| Запрос /predict
+2026-04-30 13:49:18 | INFO | req=283c540b | task=none | module = api| Запрос /predict
+2026-04-30 13:49:41 | INFO | req=205b7866 | task=none | module = api| Запрос /predict
+2026-04-30 13:50:16 | INFO | req=init | task=none | module = loader| Загрузка модели из artifacts\ruBert-base\lora\model
+2026-04-30 13:50:20 | INFO | req=init | task=none | module = loader| Модель загружена
+2026-04-30 13:56:21 | INFO | req=init | task=none | module = loader| Загрузка модели из artifacts\ruBert-base\lora\model
+2026-04-30 13:56:26 | INFO | req=init | task=none | module = loader| Модель загружена
+2026-04-30 14:00:06 | INFO | req=init | task=none | module = loader| Загрузка модели из artifacts\ruBert-base\lora\model
+2026-04-30 14:00:11 | INFO | req=init | task=none | module = loader| Модель загружена
+2026-04-30 14:03:05 | INFO | req=init | task=none | module = loader| Загрузка модели из artifacts\ruBert-base\lora\model
+2026-04-30 14:03:11 | INFO | req=init | task=none | module = loader| Модель загружена
+2026-04-30 14:04:33 | INFO | req=init | task=none | module = loader| Загрузка модели из artifacts\ruBert-base\lora\model
+2026-04-30 14:04:37 | INFO | req=init | task=none | module = loader| Модель загружена
+2026-04-30 14:05:20 | INFO | req=e54d7646 | task=none | module = api| Запрос /predict
+2026-04-30 14:05:43 | INFO | req=init | task=none | module = loader| Загрузка модели из artifacts\ruBert-base\lora\model
+2026-04-30 14:05:43 | INFO | req=init | task=none | module = loader| Загрузка модели из artifacts\ruBert-base\lora\model
+2026-04-30 14:05:43 | INFO | req=init | task=none | module = loader| Загрузка модели из artifacts\ruBert-base\lora\model
+2026-04-30 14:05:44 | INFO | req=init | task=none | module = loader| Загрузка модели из artifacts\ruBert-base\lora\model
+2026-04-30 14:05:44 | INFO | req=init | task=none | module = loader| Загрузка модели из artifacts\ruBert-base\lora\model
+2026-04-30 14:05:44 | INFO | req=adc799e8 | task=ec6693bb-184f-4ac8-bf0e-ab3513899074 | module = api| Запрос /status
+2026-04-30 14:05:52 | INFO | req=init | task=none | module = loader| Модель загружена
+2026-04-30 14:05:52 | INFO | req=init | task=none | module = loader| Модель загружена
+2026-04-30 14:05:52 | INFO | req=init | task=none | module = loader| Модель загружена
+2026-04-30 14:05:53 | INFO | req=init | task=none | module = loader| Модель загружена
+2026-04-30 14:05:53 | INFO | req=init | task=none | module = loader| Модель загружена
+2026-04-30 14:06:08 | INFO | req=init | task=none | module = loader| Загрузка модели из artifacts\ruBert-base\lora\model

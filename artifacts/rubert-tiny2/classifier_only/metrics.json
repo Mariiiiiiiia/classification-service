@@ -1,0 +1,9 @@
+{
+  "mode": "classifier_only",
+  "model_name": "cointegrated/rubert-tiny2",
+  "val_loss_min": 0.7011047431400844,
+  "epoch_min": 21,
+  "test_accuracy": 0.7673860911270983,
+  "time_per_iter": 0.006427334144467213,
+  "total_time": 23.52404296875
+}

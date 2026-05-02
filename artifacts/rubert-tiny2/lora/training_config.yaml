@@ -1,0 +1,7 @@
+batch_size: 16
+epochs: 30
+learning_rate: 0.0002
+max_length: 128
+mode: lora
+model_name: cointegrated/rubert-tiny2
+use_sampler: true
